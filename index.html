@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SQL X-Ray — what a database does with your query</title>
+    <meta
+      name="description"
+      content="Understand what happens inside a database when you run SQL: parse, plan, scan, filter, sort and limit, with rows counted at each step. Open source."
+    />
+    <meta property="og:title" content="SQL X-Ray" />
+    <meta property="og:description" content="What happens inside a database when you run one query." />
+    <meta property="og:image" content="social-card.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div>
+        <h1 data-i18n="title">SQL X-Ray</h1>
+        <p class="tagline" data-i18n="tagline"></p>
+      </div>
+      <button id="lang" type="button" class="lang" data-i18n="langSwitch" data-i18n-attr="aria-label:langLabel"></button>
+    </header>
+    <p class="notice" role="note" data-i18n="notice"></p>
+
+    <main id="main" class="lab">
+      <section class="card" aria-labelledby="s-query">
+        <h2 id="s-query" data-i18n="query"></h2>
+        <div class="row">
+          <label
+            ><span data-i18n="example"></span>
+            <select id="example"></select
+          ></label>
+          <button id="load-example" type="button" data-i18n="loadExample"></button>
+        </div>
+        <textarea id="sql" rows="4" spellcheck="false" aria-label="SQL query"></textarea>
+        <div class="actions">
+          <button id="run" type="button" class="primary" data-i18n="run"></button>
+          <label class="check"><input id="index-on" type="checkbox" checked /> <span data-i18n="index"></span></label>
+        </div>
+        <p class="help" data-i18n="indexHelp"></p>
+        <p id="error" class="error" role="alert"></p>
+      </section>
+
+      <section class="card" aria-labelledby="s-stages">
+        <h2 id="s-stages" data-i18n="stages"></h2>
+        <p class="help" data-i18n="stagesHelp"></p>
+        <ol id="stages" class="stages"></ol>
+      </section>
+
+      <section class="card" aria-labelledby="s-result">
+        <h2 id="s-result" data-i18n="result"></h2>
+        <div id="result" class="result" aria-live="polite"></div>
+      </section>
+
+      <section class="card" aria-labelledby="s-tokens">
+        <h2 id="s-tokens" data-i18n="tokens"></h2>
+        <pre id="tokens" class="pre"></pre>
+        <h2 data-i18n="tree"></h2>
+        <pre id="tree" class="pre"></pre>
+      </section>
+    </main>
+
+    <dialog id="onboard" aria-labelledby="onboard-title">
+      <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+      <p data-i18n="onboardBody"></p>
+      <form method="dialog"><button type="submit" class="primary" data-i18n="onboardClose"></button></form>
+    </dialog>
+
+    <footer class="foot">
+      <p>MIT · <a href="https://github.com/evo-dev-solutions/sql-xray">GitHub</a> · Evo Dev Solutions</p>
+    </footer>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
