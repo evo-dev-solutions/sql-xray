@@ -8,11 +8,11 @@ SQL X-Ray: see what a database does with your query, from tokens to the plan, an
 
 ## Short post (English)
 
-I built SQL X-Ray, an open-source page that shows what happens inside a database when you run a query: tokens, syntax tree, plan, and the rows read at each step. Turn the index on and off and watch the row count change. Live: https://evo-dev-solutions.netlify.app/sql-xray/ Code: https://github.com/evo-dev-solutions/sql-xray
+I built SQL X-Ray, an open-source page that shows what happens inside a database when you run a query: tokens, syntax tree, plan, and the rows read at each step. Turn the index on and off and watch the row count change. Live: https://evo-dev-solutions.github.io/sql-xray/ Code: https://github.com/evo-dev-solutions/sql-xray
 
 ## Short post (French)
 
-J'ai publié SQL X-Ray, une page open source qui montre ce qui se passe dans une base de données quand on exécute une requête : jetons, arbre syntaxique, plan, et lignes lues à chaque étape. Activez et désactivez l'index pour voir le nombre de lignes changer. En ligne : https://evo-dev-solutions.netlify.app/sql-xray/ Code : https://github.com/evo-dev-solutions/sql-xray
+J'ai publié SQL X-Ray, une page open source qui montre ce qui se passe dans une base de données quand on exécute une requête : jetons, arbre syntaxique, plan, et lignes lues à chaque étape. Activez et désactivez l'index pour voir le nombre de lignes changer. En ligne : https://evo-dev-solutions.github.io/sql-xray/ Code : https://github.com/evo-dev-solutions/sql-xray
 
 ## Talking points
 

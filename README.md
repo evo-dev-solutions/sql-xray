@@ -9,7 +9,7 @@
 
 > A small teaching engine on a sample table of 12 cities. Real databases are far more complex; the steps here are simplified.
 
-Live demo: <https://evo-dev-solutions.netlify.app/sql-xray/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/sql-xray/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![SQL X-Ray in English](docs/screenshots/desktop.png)
 

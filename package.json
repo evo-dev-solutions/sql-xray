@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/evo-dev-solutions/sql-xray.git"
   },
-  "homepage": "https://evo-dev-solutions.netlify.app/sql-xray/",
+  "homepage": "https://evo-dev-solutions.github.io/sql-xray/",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs --watch",
